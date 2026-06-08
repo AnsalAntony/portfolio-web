@@ -1,0 +1,96 @@
+{
+  "Metadata": {
+    "title": "Ansal Antony — Mobile App Developer",
+    "description": "Mobile Application Developer based in Göteborg, Sweden. Building iOS, Android and cross-platform apps for over a decade."
+  },
+  "Nav": {
+    "about": "About",
+    "projects": "Projects",
+    "experience": "Experience",
+    "contact": "Contact",
+    "talk": "Let's talk",
+    "resume": "Resume"
+  },
+  "Hero": {
+    "available": "Available for mobile app projects",
+    "greeting": "Hey, I'm",
+    "name": "Ansal",
+    "roles": [
+      "Mobile App Developer",
+      "iOS & Android Builder",
+      "React Native Engineer",
+      "UX-minded Developer"
+    ],
+    "intro": "Based in Göteborg, Sweden — building mobile experiences at <bank>Swedbank</bank>. 10+ years crafting iOS, Android & cross-platform apps that people genuinely enjoy using.",
+    "ctaWork": "See my work",
+    "ctaContact": "Get in touch"
+  },
+  "Stats": {
+    "years": "Years experience",
+    "apps": "Apps shipped",
+    "countries": "Countries worked across"
+  },
+  "About": {
+    "heading": "About me",
+    "body": "I'm a mobile developer who loves turning product ideas into smooth, dependable apps — from the first wireframe to a published store listing. My work spans news & data visualization, education, e-commerce, hospitality and enterprise tools, working with cross-functional teams across India and Sweden."
+  },
+  "Projects": {
+    "heading": "Featured Projects",
+    "items": [
+      {
+        "category": "News & Data",
+        "name": "NewSplitter",
+        "description": "Clean-reading news aggregation app with personalised feeds."
+      },
+      {
+        "category": "Data Visualization",
+        "name": "Datastory",
+        "description": "Turns complex datasets into interactive visual narratives."
+      },
+      {
+        "category": "Education",
+        "name": "Digital SYV",
+        "description": "Career-guidance platform, available on mobile and web."
+      },
+      {
+        "category": "Consumer",
+        "name": "BabySparks",
+        "description": "Child development tracker with milestones and daily activities."
+      }
+    ]
+  },
+  "Experience": {
+    "heading": "Experience",
+    "current": "current",
+    "items": [
+      {
+        "role": "Mobile Application Developer · Swedbank",
+        "description": "Building and maintaining mobile banking experiences for customers across Sweden.",
+        "current": true
+      },
+      {
+        "role": "Mobile Developer · Teams across India & Sweden",
+        "description": "Shipped TungLok+, MyTVS, OSIM, iON CID, GenKloud and more across e-commerce, hospitality and enterprise.",
+        "current": false
+      }
+    ]
+  },
+  "Contact": {
+    "heading": "Let's build something <highlight>awesome</highlight> together",
+    "body": "Open to new mobile projects and collaborations — drop me a message any time.",
+    "cta": "Say hello"
+  },
+  "Resume": {
+    "heading": "Download my resume",
+    "body": "Grab a copy of my CV in your preferred format.",
+    "pdf": "Download PDF",
+    "word": "Download Word"
+  },
+  "Theme": {
+    "light": "Switch to light mode",
+    "dark": "Switch to dark mode"
+  },
+  "Footer": {
+    "text": "Built with Next.js & Tailwind CSS"
+  }
+}

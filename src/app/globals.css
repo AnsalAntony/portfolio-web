@@ -1,0 +1,193 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: #fafafa;
+  --foreground: #1f2533;
+  --surface: #ffffff;
+  --surface-border: #e5e7eb;
+  --muted: #64748b;
+  --accent-from: #f97316;
+  --accent-to: #ec4899;
+}
+
+.dark {
+  --background: #0a0a14;
+  --foreground: #dfe3f0;
+  --surface: rgba(255, 255, 255, 0.04);
+  --surface-border: rgba(255, 255, 255, 0.1);
+  --muted: #94a3b8;
+  --accent-from: #a78bfa;
+  --accent-to: #f472b6;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-border: var(--surface-border);
+  --color-muted: var(--muted);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* Gradient shimmer text */
+.grad-text {
+  background: linear-gradient(90deg, var(--accent-from), var(--accent-to), var(--accent-from));
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shine 7s linear infinite;
+}
+@keyframes shine {
+  to {
+    background-position: 200% center;
+  }
+}
+
+/* Floating gradient blobs */
+.blob {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(80px);
+  opacity: 0.45;
+  animation: float 16s ease-in-out infinite;
+}
+.dark .blob {
+  opacity: 0.55;
+}
+.blob-1 {
+  background: linear-gradient(135deg, #8b5cf6, #ec4899);
+  width: 420px;
+  height: 420px;
+  top: -120px;
+  left: -120px;
+}
+.blob-2 {
+  background: linear-gradient(135deg, #06b6d4, #3b82f6);
+  width: 380px;
+  height: 380px;
+  top: 200px;
+  right: -140px;
+  animation-delay: -5s;
+}
+.blob-3 {
+  background: linear-gradient(135deg, #f59e0b, #ef4444);
+  width: 320px;
+  height: 320px;
+  bottom: -100px;
+  left: 30%;
+  animation-delay: -9s;
+}
+@keyframes float {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(40px, -30px) scale(1.08); }
+  66% { transform: translate(-30px, 30px) scale(0.95); }
+}
+
+/* Typing cursor */
+.cursor {
+  display: inline-block;
+  width: 3px;
+  background: var(--accent-to);
+  animation: blink 1s steps(1) infinite;
+}
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+/* Pulsing availability dot */
+.pulse-dot {
+  position: relative;
+}
+.pulse-dot::after {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  border-radius: 9999px;
+  border: 2px solid #34d399;
+  animation: pulse 2s ease-out infinite;
+}
+@keyframes pulse {
+  0% { transform: scale(0.6); opacity: 0.9; }
+  100% { transform: scale(1.6); opacity: 0; }
+}
+
+/* Tilt cards */
+.tilt-card {
+  transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+}
+.tilt-card:hover {
+  transform: translateY(-8px) rotate(-1deg) scale(1.02);
+  box-shadow: 0 20px 50px -15px rgba(167, 139, 250, 0.35);
+}
+
+/* Marquee skills strip */
+.marquee-track {
+  display: flex;
+  gap: 2.5rem;
+  animation: scroll-left 24s linear infinite;
+  white-space: nowrap;
+}
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+@keyframes scroll-left {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+/* Glow button */
+.glow-btn {
+  position: relative;
+  overflow: hidden;
+}
+.glow-btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+  transform: translateX(-120%);
+  transition: transform 0.6s ease;
+}
+.glow-btn:hover::before {
+  transform: translateX(120%);
+}
+
+/* Scroll reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.in {
+  opacity: 1;
+  transform: translateY(0);
+}
+.stagger > * {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.stagger.in > * {
+  opacity: 1;
+  transform: translateY(0);
+}
+.stagger.in > *:nth-child(1) { transition-delay: 0.05s; }
+.stagger.in > *:nth-child(2) { transition-delay: 0.15s; }
+.stagger.in > *:nth-child(3) { transition-delay: 0.25s; }
+.stagger.in > *:nth-child(4) { transition-delay: 0.35s; }
+
+/* Stat counters */
+.counter {
+  font-variant-numeric: tabular-nums;
+}

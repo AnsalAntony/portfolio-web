@@ -1,0 +1,96 @@
+{
+  "Metadata": {
+    "title": "Ansal Antony — Mobilapputvecklare",
+    "description": "Mobilapputvecklare baserad i Göteborg, Sverige. Bygger iOS-, Android- och plattformsoberoende appar i över ett decennium."
+  },
+  "Nav": {
+    "about": "Om mig",
+    "projects": "Projekt",
+    "experience": "Erfarenhet",
+    "contact": "Kontakt",
+    "talk": "Hör av dig",
+    "resume": "CV"
+  },
+  "Hero": {
+    "available": "Tillgänglig för mobilappsprojekt",
+    "greeting": "Hej, jag heter",
+    "name": "Ansal",
+    "roles": [
+      "Mobilapputvecklare",
+      "iOS- & Android-utvecklare",
+      "React Native-utvecklare",
+      "UX-medveten utvecklare"
+    ],
+    "intro": "Baserad i Göteborg, Sverige — bygger mobilupplevelser hos <bank>Swedbank</bank>. 10+ års erfarenhet av att skapa iOS-, Android- och plattformsoberoende appar som folk verkligen tycker om att använda.",
+    "ctaWork": "Se mina projekt",
+    "ctaContact": "Kontakta mig"
+  },
+  "Stats": {
+    "years": "Års erfarenhet",
+    "apps": "Lanserade appar",
+    "countries": "Länder jag arbetat i"
+  },
+  "About": {
+    "heading": "Lite om mig",
+    "body": "Jag är en mobilutvecklare som älskar att förvandla produktidéer till smidiga, pålitliga appar — från första skiss till publicering i appbutiken. Mitt arbete spänner över nyheter & datavisualisering, utbildning, e-handel, hotell- och restaurangbranschen samt företagsverktyg, i samarbete med team i Indien och Sverige."
+  },
+  "Projects": {
+    "heading": "Utvalda projekt",
+    "items": [
+      {
+        "category": "Nyheter & Data",
+        "name": "NewSplitter",
+        "description": "Nyhetsapp med fokus på ren läsupplevelse och personliga flöden."
+      },
+      {
+        "category": "Datavisualisering",
+        "name": "Datastory",
+        "description": "Förvandlar komplexa dataset till interaktiva visuella berättelser."
+      },
+      {
+        "category": "Utbildning",
+        "name": "Digital SYV",
+        "description": "Karriärvägledningsplattform, tillgänglig för mobil och webb."
+      },
+      {
+        "category": "Konsument",
+        "name": "BabySparks",
+        "description": "App för att följa barns utveckling med milstolpar och dagliga aktiviteter."
+      }
+    ]
+  },
+  "Experience": {
+    "heading": "Erfarenhet",
+    "current": "nuvarande",
+    "items": [
+      {
+        "role": "Mobilapputvecklare · Swedbank",
+        "description": "Bygger och underhåller mobila banktjänster för kunder i hela Sverige.",
+        "current": true
+      },
+      {
+        "role": "Mobilutvecklare · Team i Indien & Sverige",
+        "description": "Levererat TungLok+, MyTVS, OSIM, iON CID, GenKloud med flera inom e-handel, hotell och företag.",
+        "current": false
+      }
+    ]
+  },
+  "Contact": {
+    "heading": "Låt oss bygga något <highlight>fantastiskt</highlight> tillsammans",
+    "body": "Öppen för nya mobilappsprojekt och samarbeten — hör av dig när som helst.",
+    "cta": "Säg hej"
+  },
+  "Resume": {
+    "heading": "Ladda ner mitt CV",
+    "body": "Hämta en kopia av mitt CV i det format du föredrar.",
+    "pdf": "Ladda ner PDF",
+    "word": "Ladda ner Word"
+  },
+  "Theme": {
+    "light": "Byt till ljust läge",
+    "dark": "Byt till mörkt läge"
+  },
+  "Footer": {
+    "text": "Byggd med Next.js & Tailwind CSS"
+  }
+}
