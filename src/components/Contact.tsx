@@ -14,7 +14,7 @@ export default function Contact() {
         </h2>
         <p className="text-muted max-w-md mx-auto mb-10">{t("body")}</p>
         <a
-          href="mailto:hello@ansalantony.dev"
+          href="mailto:ansalantonyk@gmail.com"
           className="glow-btn inline-block bg-gradient-to-r from-violet-500 via-fuchsia-500 to-pink-500 text-white font-semibold rounded-full px-10 py-4 hover:scale-105 transition shadow-lg shadow-fuchsia-500/20"
         >
           ✉️ {t("cta")}

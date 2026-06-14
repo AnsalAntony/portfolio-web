@@ -1,37 +1,33 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useSyncExternalStore } from "react";
 import { useTranslations } from "next-intl";
 
 const STORAGE_KEY = "theme";
+const THEME_EVENT = "themechange";
 
-function applyTheme(isDark: boolean) {
-  document.documentElement.classList.toggle("dark", isDark);
-  localStorage.setItem(STORAGE_KEY, isDark ? "dark" : "light");
+function subscribe(callback: () => void) {
+  window.addEventListener(THEME_EVENT, callback);
+  return () => window.removeEventListener(THEME_EVENT, callback);
+}
+
+function getSnapshot() {
+  return document.documentElement.classList.contains("dark");
+}
+
+function getServerSnapshot() {
+  return false;
 }
 
 export default function ThemeToggle() {
   const t = useTranslations("Theme");
-  const [isDark, setIsDark] = useState(false);
-  const [mounted, setMounted] = useState(false);
-
-  useEffect(() => {
-    const stored = localStorage.getItem(STORAGE_KEY);
-    const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-    const initialDark = stored ? stored === "dark" : prefersDark;
-    setIsDark(initialDark);
-    applyTheme(initialDark);
-    setMounted(true);
-  }, []);
+  const isDark = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
 
   function toggle() {
     const next = !isDark;
-    setIsDark(next);
-    applyTheme(next);
-  }
-
-  if (!mounted) {
-    return <div className="w-9 h-9" aria-hidden="true" />;
+    document.documentElement.classList.toggle("dark", next);
+    localStorage.setItem(STORAGE_KEY, next ? "dark" : "light");
+    window.dispatchEvent(new Event(THEME_EVENT));
   }
 
   return (
