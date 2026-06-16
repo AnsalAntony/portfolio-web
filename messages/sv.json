@@ -1,7 +1,7 @@
 {
   "Metadata": {
     "title": "Ansal Antony — Mobilapputvecklare",
-    "description": "Mobilapputvecklare baserad i Göteborg, Sverige. Bygger iOS-, Android- och plattformsoberoende appar i över ett decennium."
+    "description": "Mobilapputvecklare baserad i Stockholm, Sverige. Bygger iOS-, Android-, webb- och plattformsoberoende appar i över ett decennium."
   },
   "Nav": {
     "about": "Om mig",
@@ -19,9 +19,10 @@
       "Mobilapputvecklare",
       "iOS- & Android-utvecklare",
       "React Native-utvecklare",
+      "Webbapputvecklare",
       "UX-medveten utvecklare"
     ],
-    "intro": "Baserad i Göteborg, Sverige — bygger mobilupplevelser hos <bank>Swedbank</bank>. 10+ års erfarenhet av att skapa iOS-, Android- och plattformsoberoende appar som folk verkligen tycker om att använda.",
+    "intro": "Baserad i Stockholm, Sverige — bygger mobilupplevelser hos <bank>Swedbank</bank>. 10+ års erfarenhet av att skapa iOS-, Android-, webb- och plattformsoberoende appar som folk verkligen tycker om att använda.",
     "ctaWork": "Se mina projekt",
     "ctaContact": "Kontakta mig"
   },

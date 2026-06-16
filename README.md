@@ -1,6 +1,6 @@
 # Ansal Antony — Portfolio
 
-Personal portfolio site for Ansal Antony, a mobile application developer based in Göteborg, Sweden. Built as a fast, statically generated, fully internationalized single-page site.
+Personal portfolio site for Ansal Antony, a mobile application developer based in Stockholm, Sweden. Built as a fast, statically generated, fully internationalized single-page site.
 
 🔗 **Live:** _add your deployment URL here_
 
@@ -30,7 +30,7 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000). The site redirects to the default locale (`/en`).
+Open [http://localhost:3000/portfolio ](http://localhost:3000/portfolio). The site redirects to the default locale (`/en`).
 
 ## Scripts
 
