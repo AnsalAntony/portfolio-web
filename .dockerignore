@@ -1,0 +1,14 @@
+node_modules
+.next
+out
+build
+.git
+.gitignore
+README.md
+AGENTS.md
+CLAUDE.md
+npm-debug.log*
+.DS_Store
+*.pem
+.env*
+.vercel
