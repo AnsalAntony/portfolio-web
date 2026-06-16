@@ -1,7 +1,7 @@
 {
   "Metadata": {
     "title": "Ansal Antony — Mobile App Developer",
-    "description": "Mobile Application Developer based in Göteborg, Sweden. Building iOS, Android and cross-platform apps for over a decade."
+    "description": "Mobile Application Developer based in Stockholm, Sweden. Building iOS, Android, web and cross-platform apps for over a decade."
   },
   "Nav": {
     "about": "About",
@@ -19,9 +19,10 @@
       "Mobile App Developer",
       "iOS & Android Builder",
       "React Native Engineer",
+      "Web Application Developer",
       "UX-minded Developer"
     ],
-    "intro": "Based in Göteborg, Sweden — building mobile experiences at <bank>Swedbank</bank>. 10+ years crafting iOS, Android & cross-platform apps that people genuinely enjoy using.",
+    "intro": "Based in Stockholm, Sweden — building mobile experiences at <bank>Swedbank</bank>. 10+ years crafting iOS, Android, web & cross-platform apps that people genuinely enjoy using.",
     "ctaWork": "See my work",
     "ctaContact": "Get in touch"
   },
